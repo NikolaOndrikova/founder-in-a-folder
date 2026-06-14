@@ -22,7 +22,7 @@ Ask one question at a time. Wait for the answer. Push back when an answer is vag
 
 Once the interview points at a candidate area, do not write the niche from intuition alone — run real research first.
 
-- Use your web search and browsing tools to actually search the internet. If a deep-research capability is available, prefer it.
+- Use Copilot CLI's built-in `/research` agent to actually investigate the web. It returns a cited report you can build on. Prefer it over guessing.
 - Investigate, with sources: who is already in this space and what they charge; the size and growth of the audience; where existing tools fall short; how the passionate community talks about the problem (forums, subreddits, reviews, communities). Look for evidence the pain is real and recurring.
 - Run several searches from different angles. Keep going until you stop learning anything new.
 - Cite what you find — every claim that came from research gets a source link. Anything you could not verify stays `[TODO: verify]`. Never invent market sizes, statistics, names, or quotes.
