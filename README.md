@@ -43,4 +43,4 @@ The **find-your-niche** skill validates the market and checks the competition wi
 
 ## License
 
-MIT. Clone it, remix it, ship your own company.
+MIT — see [LICENSE](LICENSE). Use the template, remix it, ship your own company.
