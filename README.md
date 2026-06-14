@@ -9,13 +9,16 @@ This is a **template repository** — don't work in this repo directly. Make you
 1. Click **Use this template → Create a new repository** at the top of this page.
 2. In **your** new repo, click **Code → Codespaces → Create codespace on main**.
    - The Codespace auto-installs Copilot CLI for you (this takes a minute on first launch).
-3. In the terminal, start Copilot CLI and sign in:
+3. In the terminal, start Copilot CLI by running:
    ```bash
    copilot
+   ```
+   This opens Copilot's interactive session. **Inside that session** (not your normal shell), type the slash command to sign in:
+   ```
    /login
    ```
-   (You need a GitHub Copilot Pro, Pro+, Business, or Enterprise plan.)
-4. Say:
+   and follow the browser prompt. (You need a GitHub Copilot Pro, Pro+, Business, or Enterprise plan.)
+4. Still inside the Copilot session, say:
    > I want to start a startup. Walk me through it.
 5. The skills take over: find a niche, scaffold the company, build the MVP.
 
