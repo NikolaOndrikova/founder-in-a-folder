@@ -16,7 +16,7 @@ Plan first, then build a working proof of concept under `engineering/src`. Keep 
    - local storage or SQLite, no external database to provision
    - no exotic dependencies
 4. Run the dev server and surface the forwarded port so the founder can open the live POC in a browser tab.
-5. Suggest `/diff` to review every change, then `/review` for a code-review pass. Commit in small, reviewable chunks.
+5. Use `/diff` to walk the founder through every change as inline diffs, then `/review` for a code-review pass before committing. Commit in small, reviewable chunks, and offer `/share` to save or hand off the session.
 
 ## Rules
 
