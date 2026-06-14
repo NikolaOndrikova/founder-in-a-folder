@@ -1,6 +1,6 @@
 ---
 name: start-a-startup
-description: Orchestrates the full journey from a person's interests to a startup proof of concept. Use when someone wants to start a startup, build a company from scratch, go from an idea or their interests to an MVP, become a founder, or asks to be walked through founding a company. Routes through three phases in order: find a niche, scaffold the company as folders, build a working MVP.
+description: "Orchestrates the full journey from a person's interests to a startup proof of concept. Use when someone wants to start a startup, build a company from scratch, go from an idea or their interests to an MVP, become a founder, or asks to be walked through founding a company. Routes through three phases in order: find a niche, scaffold the company as folders, build a working MVP."
 ---
 
 # Start a startup
